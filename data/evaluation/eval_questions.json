@@ -1,0 +1,380 @@
+{
+  "title": "PaySahi retrieval evaluation set",
+  "version": "0.1",
+  "notes": [
+    "40 hand-authored cases grounded in the repository corpus; verify answers against the cited page before treating as gold labels.",
+    "Unanswerable items intentionally have null source_file/source_page and should trigger abstention.",
+    "Hinglish examples are transliterated Hindi; expand after native-speaker review."
+  ],
+  "cases": [
+    {
+      "id": "PS-01",
+      "question": "UPI transfer debited but beneficiary not credited: what is the reversal deadline?",
+      "expected_answer": "Auto-reversal by beneficiary bank latest by T+1 calendar day.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-02",
+      "question": "UPI merchant payment debited but merchant confirmation missing: what is the deadline?",
+      "expected_answer": "Auto-reversal within T+5 calendar days.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-03",
+      "question": "How much compensation applies to late UPI P2P reversal?",
+      "expected_answer": "₹100 per day beyond T+1 day.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-04",
+      "question": "How much compensation applies to late UPI P2M reversal?",
+      "expected_answer": "₹100 per day beyond T+5 days.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-05",
+      "question": "What does T mean in the RBI failed-transaction circular?",
+      "expected_answer": "T is the calendar date of the transaction.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 3,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-06",
+      "question": "Are prescribed TATs outer limits or targets?",
+      "expected_answer": "They are outer limits; banks and participants should endeavour to resolve sooner.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 2,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-07",
+      "question": "Should a customer submit a claim before compensation is credited?",
+      "expected_answer": "No. Where financial compensation is involved, it is to be effected suo moto without waiting for a complaint or claim.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 2,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-08",
+      "question": "UPI mein paisa kata par saamne wale ko nahi mila, kitne din mein reverse hona chahiye?",
+      "expected_answer": "T+1 calendar day tak auto-reversal.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "hinglish"
+    },
+    {
+      "id": "PS-09",
+      "question": "Merchant ko payment gaya par confirmation nahi aaya, refund kab tak?",
+      "expected_answer": "T+5 calendar days ke andar auto-reversal.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "hinglish"
+    },
+    {
+      "id": "PS-10",
+      "question": "P2P reversal T+1 ke baad late ho to kitna compensation?",
+      "expected_answer": "₹100 per day beyond T+1.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-11",
+      "question": "P2M reversal T+5 ke baad late ho to kitna compensation?",
+      "expected_answer": "₹100 per day beyond T+5.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 4,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-12",
+      "question": "Kya T transaction ki date hoti hai ya agla working day?",
+      "expected_answer": "T transaction ki calendar date hoti hai.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 3,
+      "answerable": true,
+      "language": "hinglish"
+    },
+    {
+      "id": "PS-13",
+      "question": "Does the 2019 circular say compensation must be requested by filing a claim?",
+      "expected_answer": "No. It says compensation should be credited suo moto without waiting for a complaint or claim.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 2,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-14",
+      "question": "What is the effective date of the Reserve Bank - Integrated Ombudsman Scheme, 2026?",
+      "expected_answer": "1 July 2026.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 1,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-15",
+      "question": "Which scheme replaces RB-IOS 2021 for new complaints from 1 July 2026?",
+      "expected_answer": "Reserve Bank - Integrated Ombudsman Scheme, 2026.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 1,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-16",
+      "question": "Are complaints received before 1 July 2026 governed by the 2026 scheme?",
+      "expected_answer": "No. Such complaints, related appeals and award execution continue under RB-IOS 2021 and related instructions.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 1,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-17",
+      "question": "Must a customer first complain to the regulated entity before approaching RBI Ombudsman?",
+      "expected_answer": "Yes, the customer must first approach the concerned regulated entity.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 5,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-18",
+      "question": "When can a customer approach RBI Ombudsman if the entity does not reply?",
+      "expected_answer": "After 30 days or the applicable RBI/NPCI/Card Network timeline, whichever is higher.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 5,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-19",
+      "question": "What if the regulated entity replies but the customer is dissatisfied?",
+      "expected_answer": "The customer may approach RBI Ombudsman after receiving the unsatisfactory reply/resolution, subject to the Scheme.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 5,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-20",
+      "question": "What is the filing window after the applicable timeline expires or last communication?",
+      "expected_answer": "Within 90 days from the later of those dates, subject to the other Scheme requirements.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 5,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-21",
+      "question": "Is filing under RB-IOS 2026 free?",
+      "expected_answer": "Yes, there is no charge or fee.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 6,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-22",
+      "question": "Where can a customer file online with RBI Ombudsman?",
+      "expected_answer": "Through https://cms.rbi.org.in.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 2,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-23",
+      "question": "What is the RBI CRPC email for complaints?",
+      "expected_answer": "crpc@rbi.org.in.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 2,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-24",
+      "question": "What is the RBI complaint contact-centre number?",
+      "expected_answer": "14448; IVRS is available 24x7.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 3,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-25",
+      "question": "Can a customer file an Ombudsman complaint directly through the 14448 contact centre?",
+      "expected_answer": "No. The contact centre provides guidance and status information; filing is through CMS, email or physical mode.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 3,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-26",
+      "question": "What is the maximum compensation for consequential loss under RB-IOS 2026?",
+      "expected_answer": "Up to ₹30 lakh, subject to the Scheme.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 6,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-27",
+      "question": "What is the maximum compensation for time, expenses, harassment or mental anguish?",
+      "expected_answer": "Up to ₹3 lakh, subject to the Scheme.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 6,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-28",
+      "question": "Can a complaint be filed against every entity regulated by RBI?",
+      "expected_answer": "No. Only categories of regulated entities specifically covered by the Scheme are covered.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 1,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-29",
+      "question": "What documents should be kept for an RBI Ombudsman complaint?",
+      "expected_answer": "The complaint to the entity, its response if received, and other relevant supporting documents.",
+      "source_file": "SCHEME16012026_A.pdf",
+      "source_page": 19,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-30",
+      "question": "Can a complainant appeal an RBI Ombudsman Award?",
+      "expected_answer": "Yes, within 30 days of receipt of the Award; a further period up to 30 days may be allowed for sufficient cause.",
+      "source_file": "SCHEME16012026_A.pdf",
+      "source_page": 15,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-31",
+      "question": "What is the first step if my UPI payment is pending?",
+      "expected_answer": "The supplied documents do not define a live transaction-status check. Contact the issuer bank/UPI app and use its complaint channel; do not infer live status from policy text.",
+      "source_file": null,
+      "source_page": null,
+      "answerable": false,
+      "language": "english"
+    },
+    {
+      "id": "PS-32",
+      "question": "Can PaySahi itself reverse a UPI transaction?",
+      "expected_answer": "Not established by the supplied documents; the assistant cannot initiate bank reversals.",
+      "source_file": null,
+      "source_page": null,
+      "answerable": false,
+      "language": "english"
+    },
+    {
+      "id": "PS-33",
+      "question": "Will I definitely get compensation for a failed payment?",
+      "expected_answer": "No guarantee can be made from the documents alone; eligibility and facts must be checked with the regulated entity.",
+      "source_file": null,
+      "source_page": null,
+      "answerable": false,
+      "language": "english"
+    },
+    {
+      "id": "PS-34",
+      "question": "Does this corpus specify the exact refund time for a wrong UPI ID sent voluntarily?",
+      "expected_answer": "Not answered by the supplied documents.",
+      "source_file": null,
+      "source_page": null,
+      "answerable": false,
+      "language": "english"
+    },
+    {
+      "id": "PS-35",
+      "question": "Does this corpus specify compensation for a UPI fraud caused by sharing an OTP?",
+      "expected_answer": "Not answered by the supplied documents; fraud handling is outside these failed-transaction TAT rows.",
+      "source_file": null,
+      "source_page": null,
+      "answerable": false,
+      "language": "english"
+    },
+    {
+      "id": "PS-36",
+      "question": "Does this corpus state whether a particular UPI app's server is down right now?",
+      "expected_answer": "Not answerable from static policy documents; live service status is not included.",
+      "source_file": null,
+      "source_page": null,
+      "answerable": false,
+      "language": "english"
+    },
+    {
+      "id": "PS-37",
+      "question": "Kya RBI Ombudsman mein complaint karne ke liye fees lagti hai?",
+      "expected_answer": "Nahi. RB-IOS 2026 ke tahat complaint file/resolve karne ki koi fee nahi hai.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 6,
+      "answerable": true,
+      "language": "hinglish"
+    },
+    {
+      "id": "PS-38",
+      "question": "Bank 30 din se reply nahi kar raha, kya RBI ja sakta hoon?",
+      "expected_answer": "Applicable RBI/NPCI/Card Network timeline aur 30 days mein jo zyada ho, uske baad RBI Ombudsman ja sakte hain.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 5,
+      "answerable": true,
+      "language": "hinglish"
+    },
+    {
+      "id": "PS-39",
+      "question": "RBI complaint ka status kaise track karun?",
+      "expected_answer": "CMS portal par complaint number aur mobile number se; 14448 se status assistance bhi mil sakti hai.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 6,
+      "answerable": true,
+      "language": "hinglish"
+    },
+    {
+      "id": "PS-40",
+      "question": "Can the customer approach any specific RBI Ombudsman office?",
+      "expected_answer": "No. The complainant need not approach a specific office; allocation is handled internally.",
+      "source_file": "RBIOS01072026.pdf",
+      "source_page": 3,
+      "answerable": true,
+      "language": "english"
+    },
+    {
+      "id": "PS-41",
+      "question": "Does the 2019 circular define T in business days?",
+      "expected_answer": "No. It explicitly defines T as the calendar date of the transaction.",
+      "source_file": "NT6720092019.pdf",
+      "source_page": 3,
+      "answerable": true,
+      "language": "english"
+    }
+  ]
+}
